@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./banner_github_profile4.gif" alt="Banner Image">
-</p>
+<p align="center"><img src="./banner_github_wanderer.png" alt="Poetic illustration inspired by Caspar David Friedrich's Wanderer above the Sea of Fog with golden-ratio geometry and glowing data flows" width="100%"></p>
 
 # About Me
 
