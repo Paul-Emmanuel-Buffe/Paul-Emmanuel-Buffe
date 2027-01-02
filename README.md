@@ -47,7 +47,7 @@ Currently working at **Arkose** (multi-site climbing & F&B network), where I bui
 ## Featured Projects
 
 
-- **[Data Engineering Case Studies](https://github.com/Paul-Emmanuel-Buffe/data-engineering-case-studies)** — Three anonymized production architecture write-ups: multi-site dbt Medallion warehouse, bidirectional Klaviyo CRM/GDPR consent reconciliation, and post-acquisition multi-source historical data reconciliation.
+- **[Data Engineering Case Studies](https://github.com/Paul-Emmanuel-Buffe/data-engineering-case-studies)** — Three anonymized production architecture write-ups: multi-site dbt Medallion warehouse, bidirectional Klaviyo CRM/GDPR consent reconciliation, and multi-source historical data reconciliation for newly integrated venues.
 - **Arkose Peak *(In Progress — 2027 Flagship)*** — End-to-end attendance & F&B forecasting system with daily LLM operational briefs (`BigQuery`, `dbt`, `Pandera`, `LightGBM`, `FastAPI`, `Docker`, `Cloud Run`, `CI/CD`).
 - **[Apartment Hunter](https://github.com/Paul-Emmanuel-Buffe/apartment-hunter)** — King County house price prediction (`R² = 0.91`) with Power BI EDA, `HistGradientBoosting`, Flask JSON API, and Docker deployment.
 - **[Sparkle Movie](https://github.com/Paul-Emmanuel-Buffe/sparkle-movie)** — MovieLens recommendation system built with **Apache Spark (PySpark)** comparing ALS, KNN, and TF-IDF filtering.
