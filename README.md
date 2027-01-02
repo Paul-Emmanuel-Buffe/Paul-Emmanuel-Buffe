@@ -40,6 +40,8 @@ Currently working at **Arkose** (multi-site climbing & F&B network), where I bui
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
@@ -47,7 +49,7 @@ Currently working at **Arkose** (multi-site climbing & F&B network), where I bui
 ## Featured Projects
 
 
-- **[Data Engineering Case Studies](https://github.com/Paul-Emmanuel-Buffe/data-engineering-case-studies)** — Three anonymized production architecture write-ups: multi-site dbt Medallion warehouse, bidirectional Klaviyo CRM/GDPR consent reconciliation, and multi-source historical data reconciliation for newly integrated venues.
+- **[Data Engineering Case Studies](https://github.com/Paul-Emmanuel-Buffe/data-engineering-case-studies)** — Four anonymized production data engineering case studies: Medallion dbt warehouse, bidirectional Klaviyo v3/GDPR sync, multi-source historical data reconciliation for newly integrated venues, and omnichannel GA4/Google Ads ELT (GitHub Actions) with an AI-ready SQL semantic layer.
 - **Arkose Peak *(In Progress — 2027 Flagship)*** — End-to-end attendance & F&B forecasting system with daily LLM operational briefs (`BigQuery`, `dbt`, `Pandera`, `LightGBM`, `FastAPI`, `Docker`, `Cloud Run`, `CI/CD`).
 - **[Apartment Hunter](https://github.com/Paul-Emmanuel-Buffe/apartment-hunter)** — King County house price prediction (`R² = 0.91`) with Power BI EDA, `HistGradientBoosting`, Flask JSON API, and Docker deployment.
 - **[Sparkle Movie](https://github.com/Paul-Emmanuel-Buffe/sparkle-movie)** — MovieLens recommendation system built with **Apache Spark (PySpark)** comparing ALS, KNN, and TF-IDF filtering.
